@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Vimalarajah Mathujan Banner" />
+  <img src="assets/hero.svg.svg" width="100%" alt="Vimalarajah Mathujan Banner" />
 </div>
 
 <br/>
@@ -42,7 +42,7 @@ I'm **Vimalarajah Mathujan**, an **Information Systems Undergraduate** at **Saba
 ### 🧭 Systems Architecture Blueprint
 
 <div align="center">
-  <img src="assets/architecture.svg" width="100%" alt="Systems Architecture Blueprint" />
+  <img src="assets/architecture.svg.svg" width="100%" alt="Systems Architecture Blueprint" />
 </div>
 
 <br/>
@@ -69,5 +69,5 @@ I'm **Vimalarajah Mathujan**, an **Information Systems Undergraduate** at **Saba
 ---
 
 <div align="center">
-  <img src="assets/footer.svg" width="100%" alt="Footer" />
+  <img src="assets/footer.svg.svg" width="100%" alt="Footer" />
 </div>
