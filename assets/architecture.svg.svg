@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+  <rect width="1200" height="250" rx="16" fill="#030804" stroke="#14532d" stroke-width="1.5" />
+  <text x="40" y="45" fill="#4ade80" font-family="monospace, sans-serif" font-size="13" letter-spacing="2">SYSTEMS ARCHITECTURE PHILOSOPHY • END-TO-END ENGINEERING FLOW</text>
+
+  
+  <rect x="40" y="70" width="265" height="145" rx="12" fill="#061209" stroke="#166534" stroke-width="1" />
+  <text x="60" y="100" fill="#22c55e" font-family="monospace, sans-serif" font-size="12" letter-spacing="1">01 • INGEST &amp; STORE</text>
+  <text x="60" y="128" fill="#f0fdf4" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Data Foundation</text>
+  <text x="60" y="152" fill="#86efac" font-family="system-ui, sans-serif" font-size="13" opacity="0.75">Relational &amp; NoSQL Schemas</text>
+  <text x="60" y="170" fill="#86efac" font-family="system-ui, sans-serif" font-size="13" opacity="0.75">Media &amp; Resume Storage</text>
+  <rect x="60" y="182" width="220" height="22" rx="6" fill="#052e16" />
+  <text x="72" y="197" fill="#4ade80" font-family="monospace, sans-serif" font-size="11">PostgreSQL • Firebase • S3</text>
+
+  
+  <rect x="325" y="70" width="265" height="145" rx="12" fill="#061209" stroke="#14532d" stroke-width="1" />
+  <text x="345" y="100" fill="#10b981" font-family="monospace, sans-serif" font-size="12" letter-spacing="1">02 • RETRIEVAL &amp; ML</text>
+  <text x="345" y="128" fill="#f0fdf4" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Context &amp; Features</text>
+  <text x="345" y="152" fill="#86efac" font-family="system-ui, sans-serif" font-size="13" opacity="0.75">RAG Pipelines &amp; Transformers</text>
+  <text x="345" y="170" fill="#86efac" font-family="system-ui, sans-serif" font-size="13" opacity="0.75">Predictive &amp; Vision Pipelines</text>
+  <rect x="345" y="182" width="225" height="22" rx="6" fill="#052e16" />
+  <text x="357" y="197" fill="#34d399" font-family="monospace, sans-serif" font-size="11">RAG • scikit-learn • YOLOv8</text>
+
+  
+  <rect x="610" y="70" width="265" height="145" rx="12" fill="#061209" stroke="#166534" stroke-width="1" />
+  <text x="630" y="100" fill="#4ade80" font-family="monospace, sans-serif" font-size="12" letter-spacing="1">03 • AGENTS &amp; APIS</text>
+  <text x="630" y="128" fill="#f0fdf4" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Intelligent Core</text>
+  <text x="630" y="152" fill="#86efac" font-family="system-ui, sans-serif" font-size="13" opacity="0.75">Agentic Workflows &amp; LLMs</text>
+  <text x="630" y="170" fill="#86efac" font-family="system-ui, sans-serif" font-size="13" opacity="0.75">REST &amp; Real-Time Backends</text>
+  <rect x="630" y="182" width="225" height="22" rx="6" fill="#052e16" />
+  <text x="642" y="197" fill="#86efac" font-family="monospace, sans-serif" font-size="11">LangGraph • NestJS • FastAPI</text>
+
+  
+  <rect x="895" y="70" width="265" height="145" rx="12" fill="#061209" stroke="#15803d" stroke-width="1" />
+  <text x="915" y="100" fill="#22c55e" font-family="monospace, sans-serif" font-size="12" letter-spacing="1">04 • BUILD &amp; SHIP</text>
+  <text x="915" y="128" fill="#f0fdf4" font-family="system-ui, sans-serif" font-size="18" font-weight="700">User Experience</text>
+  <text x="915" y="152" fill="#86efac" font-family="system-ui, sans-serif" font-size="13" opacity="0.75">Web &amp; Cross-Platform Mobile</text>
+  <text x="915" y="170" fill="#86efac" font-family="system-ui, sans-serif" font-size="13" opacity="0.75">Dockerized Cloud Deployments</text>
+  <rect x="915" y="182" width="225" height="22" rx="6" fill="#052e16" />
+  <text x="927" y="197" fill="#4ade80" font-family="monospace, sans-serif" font-size="11">React • Flutter • Docker</text>
+</svg>
