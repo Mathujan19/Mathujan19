@@ -76,6 +76,20 @@ I'm **Vimalarajah Mathujan**, an **Information Systems undergraduate** at **Saba
 | **Data & Mapping** | `PostgreSQL` `Prisma` `Firebase / Firestore` `Leaflet` |
 
 <br/>
+### 📊 GitHub Telemetry
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mathujan19&theme=transparent&bg_color=030804&title_color=4ade80&text_color=86efac&icon_color=22c55e&border_color=14532d" height="180" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mathujan19&theme=transparent&bg_color=030804&title_color=4ade80&text_color=86efac&border_color=14532d" height="180" alt="Top Languages by Repo" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mathujan19&theme=dark&background=030804&border=14532d&stroke=14532d&ring=22c55e&fire=4ade80&currStreakNum=f0fdf4&sideNums=4ade80&currStreakLabel=22c55e&sideLabels=86efac&dates=15803d&border_radius=12" alt="GitHub Streak" />
+</div>
+
+<br/>
 
 ---
 
