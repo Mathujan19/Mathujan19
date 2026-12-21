@@ -6,7 +6,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Building+Full-Stack+%26+Agentic+AI+Systems;AI%2FML+Engineering+%7C+RAG+Pipelines+%7C+Computer+Vision;Turning+Real-World+Problems+into+Systematic+Solutions" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Building+Full-Stack+Apps+%26+AI+Prototypes;Agentic+AI+%7C+RAG+%7C+Computer+Vision;Learning+by+Building+and+Shipping+Projects" alt="Typing SVG" />
   </a>
 </div>
 
@@ -31,38 +31,49 @@
 
 ### ☣️ Practical Engineering, Intelligent Systems
 
-I'm **Vimalarajah Mathujan**, an **Information Systems Undergraduate** at **Sabaragamuwa University of Sri Lanka (SUSL)**. I design and build full-stack software and AI/ML platforms where **clean system architecture**, **multi-agent & RAG workflows**, and **real-time computer vision** solve everyday problems across career tech, telecom, transport, and agriculture.
+I'm **Vimalarajah Mathujan**, an **Information Systems undergraduate** at **Sabaragamuwa University of Sri Lanka (SUSL)**. My public repositories show hands-on work in full-stack web and mobile applications, agentic AI and RAG prototypes, and robotics and computer-vision experiments. Project maturity varies; the linked repositories show their current scope and status.
 
-- 🎓 B.Sc. (Hons) in Information Systems (`22FIS0583`), Faculty of Computing, SUSL
-- 🏆 **IEEE Innovation Nation Sri Lanka (INSL) 2026** Quarterfinalist (Top 25) & **CodeArena'26** Top 11 Finalist
+- 🎓 B.Sc. (Hons) in Information Systems, Faculty of Computing, SUSL
+- 🏆 **IEEE Innovation Nation Sri Lanka (INSL) 2026** Top 25 & **CodeArena'26** Top 11 finalist
 - 🚀 Open to **Software Engineer** and **AI/ML Engineer** internships
 
 ---
 
-### 🧭 Systems Architecture Blueprint
+### 🚀 Selected Work
+
+| Project | Current scope |
+| :--- | :--- |
+| [NexCareer AI](https://github.com/Mathujan19/NexCareer_AI) | **In progress:** supervised multi-agent career-management platform using LangGraph. |
+| [TelcomFix](https://github.com/Mathujan19/Telcom-Fix-) | **Competition prototype:** web and mobile telecom fault-management app using simulated tower and alarm data, Firebase, and a Gemini-powered RAG assistant. |
+| [RoboGuard AI](https://github.com/Mathujan19/Robo-guard) | **Under development:** Python robotics, vision, and simulation components, including YOLOv8-based object detection. |
+| [Personal portfolio](https://github.com/Mathujan19/portfolio_web) | Next.js and TypeScript portfolio site. |
+
+---
+
+### 🧭 Engineering Workflow
 
 <div align="center">
-  <img src="assets/architecture.svg.svg" width="100%" alt="Systems Architecture Blueprint" />
+  <img src="assets/architecture.svg.svg" width="100%" alt="Illustrative engineering workflow" />
 </div>
 
 <br/>
 
 ---
 
-### 🛠️ Technical Arsenal
+### 🛠️ Technologies in My Public Repositories
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,java,php,react,nextjs,flutter,nodejs,nestjs,express,fastapi,flask,postgres,mysql,firebase,docker,aws,git,github,linux,vscode&theme=dark&perline=11" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,nestjs,postgres,firebase,git,github&theme=dark&perline=11" alt="Technologies used in public repositories" />
 </div>
 
 <br/>
 
-| Layer | Technologies & Frameworks |
+| Area | Technologies |
 | :--- | :--- |
-| **Agentic AI & Retrieval** | `LangGraph` `Google Gemini API` `RAG` `LiteLLM` `Ollama` `LM Studio` `Hugging Face Transformers` |
-| **ML & Computer Vision** | `YOLOv8` `OpenCV` `scikit-learn` `pandas` `numpy` `joblib` |
-| **Full-Stack & Mobile** | `React` `Next.js` `React Native (Expo)` `Flutter` `Node.js` `NestJS` `Express.js` `FastAPI` `Flask` `Tailwind CSS` |
-| **Data, Cloud & DevOps** | `PostgreSQL` `MySQL` `Firebase` `AWS S3` `Docker` `GitHub Actions` `Vercel` `Render` `Socket.io` `Leaflet GIS` |
+| **AI & Retrieval** | `LangGraph` `Google Gemini API` `RAG` |
+| **Computer Vision** | `YOLOv8` `Python` |
+| **Web & Mobile** | `React` `Next.js` `TypeScript` `JavaScript` `React Native (Expo)` `Node.js` `NestJS` |
+| **Data & Mapping** | `PostgreSQL` `Prisma` `Firebase / Firestore` `Leaflet` |
 
 <br/>
 
