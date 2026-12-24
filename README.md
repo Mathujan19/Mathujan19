@@ -46,7 +46,7 @@ I'm **Vimalarajah Mathujan**, an **Information Systems undergraduate** at **Saba
 | [NexCareer AI](https://github.com/Mathujan19/NexCareer_AI) | **In progress:** supervised multi-agent career-management platform using LangGraph. |
 | [TelcomFix](https://github.com/Mathujan19/Telcom-Fix-) | **Competition prototype:** web and mobile telecom fault-management app using simulated tower and alarm data, Firebase, and a Gemini-powered RAG assistant. |
 | [RoboGuard AI](https://github.com/Mathujan19/Robo-guard) | **Under development:** Python robotics, vision, and simulation components, including YOLOv8-based object detection. |
-| [Personal portfolio](https://github.com/Mathujan19/portfolio_web) | Next.js and TypeScript portfolio site. |
+| [GPT-2 From Scratch](https://github.com/Mathujan19/GPT-2-) | **In development:** GPT-2 small architecture implemented from scratch with TensorFlow/Keras, including causal masked self-attention and Transformer blocks. |
 
 ---
 
