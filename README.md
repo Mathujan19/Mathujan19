@@ -43,8 +43,8 @@ I'm **Vimalarajah Mathujan**, an **Information Systems undergraduate** at **Saba
 
 | Project | Current scope |
 | :--- | :--- |
-| [NexCareer AI](https://github.com/Mathujan19/NexCareer_AI) | **In progress:** supervised multi-agent career-management platform using LangGraph. |
-| [TelcomFix](https://github.com/Mathujan19/Telcom-Fix-) | **Competition prototype:** web and mobile telecom fault-management app using simulated tower and alarm data, Firebase, and a Gemini-powered RAG assistant. |
+| [TerraRisk AI](https://github.com/Mathujan19/terrarisk-ai) | **Portfolio prototype:** maps relative landslide risk in Sri Lanka's hill country using terrain and land-cover data; not an official warning system. |
+| [Hairstyle Recommendation AI](https://github.com/Mathujan19/hairstyle--recommendation-ai) | **AI service:** FastAPI face detection (not recognition), Gemini hairstyle suggestions, and style previews, integrated with Flutter and NestJS. |
 | [RoboGuard AI](https://github.com/Mathujan19/Robo-guard) | **Under development:** Python robotics, vision, and simulation components, including YOLOv8-based object detection. |
 | [GPT-2 From Scratch](https://github.com/Mathujan19/GPT-2-) | **In development:** GPT-2 small architecture implemented from scratch with TensorFlow/Keras, including causal masked self-attention and Transformer blocks. |
 
